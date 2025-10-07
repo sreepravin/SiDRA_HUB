@@ -62,7 +62,7 @@ export const Navigation = () => {
               className="hover:opacity-80 transition-opacity"
             >
               <img 
-                src="/SiDRA_LOGO.png" 
+                src="/SIDRA_LOGO.png" 
                 alt="SiDRA Hub Logo" 
                 className="h-10 w-auto"
               />
